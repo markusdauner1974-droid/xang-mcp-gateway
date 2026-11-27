@@ -39,7 +39,7 @@ target-version = "py313"
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "UP", "B"]
 # Greenfield: no ignores until a real convention demands one (document any
-# future ignore here with a reason, as in the operator's paperbroker repo).
+# future ignore here with a reason, as in the operator's other repos).
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -7,7 +7,7 @@ Endpoint contract:
   JSON-RPC -32000 instead of tearing down the protocol surface.
 - GET /healthz — local liveness only, NO backend call (a coupled healthcheck
   would mark the container unhealthy whenever the screener backend restarts;
-  same rationale as the paperbroker phase-5 judge decision).
+  the operator's earlier decision, same rationale).
 - GET /readyz — active readiness: backend tools/list probe plus, when SQL
   enrichment is configured, a database ping.
 

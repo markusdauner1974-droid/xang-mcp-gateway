@@ -1,5 +1,5 @@
 # Build the arm64/amd64 images automatically and publish them to GHCR.
-# Same SHA-pinned action set as the operator's paperbroker-screener pipeline.
+# Same SHA-pinned action set as the operator's other stacks.
 # No GHCR token setup needed: GITHUB_TOKEN has write:packages by default
 # for the repo that owns the package.
 

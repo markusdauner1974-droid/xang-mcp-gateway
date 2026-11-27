@@ -53,7 +53,7 @@ application.
 ## Deployment (Arcane stack template)
 
 `docker-compose.yml` in this repository is the Arcane import template, following
-the operator's paperbroker-screener pattern: image from GHCR (built by CI on every
+the operator's existing stack pattern: image from GHCR (built by CI on every
 `main` push as `ghcr.io/markusdauner1974-droid/xang-mcp-gateway:latest` +
 `:sha-<commit>`, arm64+amd64), LAN-only host binding, external `md-netzwerk`
 attachment (backend and Postgres reachable by container name), and **mandatory**
@@ -262,7 +262,7 @@ ruff check .                            # lint (pyproject.toml config)
 ```
 
 CI runs on every push/PR (ruff 0.16.10 + pytest on Python 3.13 + Docker build
-smoke, same conventions as the operator's `paperbroker` repo).
+smoke, the same conventions as the operator's other stacks).
 
 English is the language of this repository (issues, PRs, commits, docs); the
 operator's working language is German — keep chat communication in German.

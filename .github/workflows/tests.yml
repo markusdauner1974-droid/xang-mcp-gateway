@@ -5,11 +5,11 @@ on:
     branches: [main]
   pull_request:
 
-# Read-only by default (paperbroker convention).
+# Read-only by default (the operator's CI convention).
 permissions:
   contents: read
 
-# Cancel superseded runs on the same branch (paperbroker convention).
+# Cancel superseded runs on the same branch (the operator's CI convention).
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true

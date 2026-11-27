@@ -1,8 +1,8 @@
-# XANG MCP Gateway — operator stack template (Arcane import, paperbroker pattern).
+# XANG MCP Gateway — operator stack template (Arcane import, operator stack pattern).
 #
 # Every operator-specific value is an env reference with a default; secrets are
 # MANDATORY via ${VAR:?...} so an import never deploys with missing credentials
-# (lesson from the paperbroker PR #7 review).
+# (a lesson from an earlier stack review).
 #
 # Arcane env block suggestion (individual values, not on GitHub):
 #   GATEWAY_TOKEN=<own client token for AI clients>
